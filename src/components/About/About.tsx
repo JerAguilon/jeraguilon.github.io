@@ -36,18 +36,13 @@ const ABOUT_NODE = (
       in an intersection of backend, data, and machine learning.
     </p>
     <p>
-      &nbsp;&nbsp;&nbsp;* I currently work as an Algo Engineer/Lead at Hudson River Trading.
-    </p>
-    <p>
-      &nbsp;&nbsp;&nbsp;* I formerly worked at Facebook and did internships at
-      Google, Lyft, and Amazon.
+      &nbsp;&nbsp;&nbsp;* I currently work at Hudson River Trading as an Algo Engineer &amp; Lead.
     </p>
   </div>
 );
 
 const CONTACT_NODE = (
   <div>
-    <p><b>Email: </b>jeremyaguilon1[at]gmail.com</p>
     <p><b>LinkedIn: </b><a href="https://linkedin.com/in/jeraguilon" target="_blank">JerAguilon</a></p>
     <p><b>GitHub: </b><a href="https://github.com/jeraguilon" target="_blank">JerAguilon</a></p>
   </div>
