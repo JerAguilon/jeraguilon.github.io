@@ -54,10 +54,6 @@ extra lines catered towards your problem.
 
 ______
 
-<SubscribeForm />
-
-______
-
 # Dynamic Programming
 
 Consider the following interview question: `Jack is hopping backwards and

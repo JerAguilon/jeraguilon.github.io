@@ -6,6 +6,7 @@ export interface JobEntryProperties {
   company: string;
   role: string;
   time: string;
+  year?: string;
   children: Element | JSX.Element;
 }
 
@@ -18,6 +19,7 @@ export class JobEntry extends React.Component<JobEntryProperties, {}> {
     return (
       <>
         <div className="job-entry">
+          {this.props.year && <h3>{this.props.year}</h3>}
           <div className={"workpanel-marker workpanel-marker-" + this.props.company.toLowerCase().split(' ').join('')}>
           </div>
           <div className="timeline-entry">

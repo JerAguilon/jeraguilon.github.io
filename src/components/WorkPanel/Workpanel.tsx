@@ -20,11 +20,15 @@ export class WorkPanel extends React.Component<WorkPanelProperties, {}> {
         <SEO url="professional" />
         <div className="workpanels">
           <div className="entries">
-            <JobEntry company="Hudson River Trading" role="Algo Engineer" time="2022">
+            <div className="job-entry">
+              <div className="workpanel-marker">
+              </div>
+            </div>
+            <JobEntry company="Hudson River Trading" year="2022" role="Algo Engineer/Lead" time="2022">
               <p>
               </p>
             </JobEntry>
-            <JobEntry company="Facebook" role="Software Engineer" time="2019-2022">
+            <JobEntry company="Facebook" year="2019" role="Software Engineer" time="2019-2022">
               <p>
                 I spent my tenure at Facebook working on Monetization Integrity. In short,
                 we decided whether an entity on IG/FB is monetizable or not using a mix of
@@ -50,7 +54,7 @@ export class WorkPanel extends React.Component<WorkPanelProperties, {}> {
                 </ul>
               </p>
             </JobEntry>
-            <JobEntry company="Google" role="Associate Product Manager Intern" time="Summer 2018">
+            <JobEntry company="Google" role="Associate Product Manager Intern" year="2018" time="Summer 2018">
               <p>
                 As an APM intern, I worked on the Assistant on automotive surfaces team.
                 My project primarily focused on defining a new feature that will improve the
@@ -71,7 +75,7 @@ export class WorkPanel extends React.Component<WorkPanelProperties, {}> {
                 microservices.
                             </p>
             </JobEntry>
-            <JobEntry company="Amazon" role="Software Engineering Intern" time="Summer 2017">
+            <JobEntry company="Amazon" year="2017" role="Software Engineering Intern" time="Summer 2017">
               <p>
                 Amazon Personalization houses an incredibly sophisticated product recommendation
                 system, driven by years of A/B tests. One of the biggest challenges at Amazon
@@ -91,7 +95,7 @@ export class WorkPanel extends React.Component<WorkPanelProperties, {}> {
                 unique, as I got my interview after completing the Google Foobar challenge.
                             </p>
             </JobEntry>
-            <JobEntry company="Vertafore" role="Software Engineering Intern" time="Summer 2016">
+            <JobEntry company="Vertafore" year="2016" role="Software Engineering Intern" time="Summer 2016">
               <p>
                 In the summer fo 2016, I worked with Vertafore on ImageRight,
                 an insurance software that facilitates agent productivity.

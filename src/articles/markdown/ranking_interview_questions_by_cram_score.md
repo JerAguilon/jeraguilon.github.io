@@ -24,7 +24,4 @@ contains interactive code that can solve many of these questions.
 
 ____
 
-<SubscribeForm />
-____
-
 <CramScore />
