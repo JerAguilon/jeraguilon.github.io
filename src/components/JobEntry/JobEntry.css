@@ -41,10 +41,6 @@
   background: linear-gradient( 0deg, #fefefe 0%, #fefefe 33%, #ff9900 33%, #ff9900 66%, #131A22 66%, #131A22 100%);
 }
 
-.workpanel-marker-internblitz {
-  background: linear-gradient( 0deg, #FFFFFF 0%, #FFFFFF 50%, #E74C3C 50%, #E74C3C 50%);
-}
-
 .workpanel-marker-vertafore {
   background: linear-gradient( 0deg, #f95203 0%, #f95203 50%, #fefefe 50%, #fefefe 100%);
 }

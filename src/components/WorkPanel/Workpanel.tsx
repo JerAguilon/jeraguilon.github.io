@@ -92,18 +92,6 @@ export class WorkPanel extends React.Component<WorkPanelProperties, {}> {
                 Check out my portfolio for what that is!
                             </p>
             </JobEntry>
-            <JobEntry company="InternBlitz" role="Technical Co-founder" time="Fall 2016-Fall 2017">
-              <p>
-                <a href="https://careerblitz.io">InternBlitz</a> is the common application for
-                internships. I worked on the core functionality of the platform
-                by architecting internship web scrapers, improving the application pipeline,
-                launching a user dashboard, and maturing a messaging system prototype--all
-                so that people could conduct an end-to-end internship search under one platform.
-                InternBlitz was accepted into
-                                Georgia Tech's <a href="http://startupsummer.gatech.edu/">2017 Startup Launch</a>.
-                I balanced my work with my internship at Amazon.
-                            </p>
-            </JobEntry>
             <JobEntry company="Vertafore" role="Software Engineering Intern" time="Summer 2016">
               <p>
                 In the summer fo 2016, I worked with Vertafore on ImageRight,
