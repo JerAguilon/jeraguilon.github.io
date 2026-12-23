@@ -89,7 +89,6 @@ export class WorkPanel extends React.Component<WorkPanelProperties, {}> {
                 pipeline statuses in a Spanner database, I made complex tasks such as diagnosing the
                 root cause of a cascading pipeline automatic. My entrance into this program was quite
                 unique, as I got my interview after completing the Google Foobar challenge.
-                Check out my portfolio for what that is!
                             </p>
             </JobEntry>
             <JobEntry company="Vertafore" role="Software Engineering Intern" time="Summer 2016">

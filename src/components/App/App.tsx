@@ -5,7 +5,6 @@ import { BlogPanel } from 'components/BlogPanel';
 import { EducationPanel } from 'components/EducationPanel';
 import { GolfTools } from 'components/Golf';
 import { PixelLogoAction } from 'components/Logo';
-import { PortfolioPanel } from 'components/PortfolioPanel';
 import { Route, BrowserRouter } from 'react-router-dom';
 import { WorkPanel } from 'components/WorkPanel';
 import { Wrapper } from 'components/Wrapper';
@@ -16,7 +15,7 @@ import favicon from './favicon';
 
 
 enum CurrentPage {
-  ABOUT, PROFESSIONAL, EDUCATION, PORTFOLIO, BLOG, GOLF
+  ABOUT, PROFESSIONAL, EDUCATION, BLOG, GOLF
 }
 
 export interface AppState {
@@ -27,7 +26,6 @@ const PAGE_TO_COLOR = {
   ABOUT: '#b7d2e0',
   PROFESSIONAL: '#f9de77',
   EDUCATION: '#f1c2bb',
-  PORTFOLIO: '#a8d6c7',
   BLOG: '#fdfdfd',
   GOLF: '#e8f5e9',
 }
@@ -36,7 +34,6 @@ const PAGE_TO_PIXEL_ACTION = {
   ABOUT: PixelLogoAction.CODING,
   PROFESSIONAL: PixelLogoAction.SLEEPING,
   EDUCATION: PixelLogoAction.DRINKING,
-  PORTFOLIO: PixelLogoAction.THINKING,
   BLOG: PixelLogoAction.READING,
   GOLF: PixelLogoAction.THINKING,
 }
@@ -59,8 +56,6 @@ export class App extends React.Component<{}, AppState> {
       return CurrentPage.PROFESSIONAL;
     } else if (window.location.pathname === '/education') {
       return CurrentPage.EDUCATION;
-    } else if (window.location.pathname === '/portfolio') {
-      return CurrentPage.PORTFOLIO;
     } else if (window.location.pathname === '/golf') {
       return CurrentPage.GOLF;
     } else {
@@ -86,10 +81,6 @@ export class App extends React.Component<{}, AppState> {
 
           <Route exact path="/education" render={(routeProps) => (
             <EducationPanel renderCallback={this.handleTransition(CurrentPage.EDUCATION)} />
-          )} />
-
-          <Route exact path="/portfolio" render={(routeProps) => (
-            <PortfolioPanel renderCallback={this.handleTransition(CurrentPage.PORTFOLIO)} />
           )} />
 
           <Route exact path="/blog" render={(routeProps) => (

@@ -84,9 +84,6 @@ export class Wrapper extends React.Component<WrapperProps, WrapperState> {
               <NavLink to='/education' onClick={this.clickHandler}>
                 <h3>Education</h3>
               </NavLink>
-              <NavLink to='/portfolio' onClick={this.clickHandler}>
-                <h3>Portfolio</h3>
-              </NavLink>
               <NavLink to='/blog' onClick={this.clickHandler}>
                 <h3>Blog</h3>
               </NavLink>
@@ -120,9 +117,6 @@ export class Wrapper extends React.Component<WrapperProps, WrapperState> {
             </NavLink>
             <NavLink to='/education' onClick={this.clickHandler}>
               <h3>Education</h3>
-            </NavLink>
-            <NavLink to='/portfolio' onClick={this.clickHandler}>
-              <h3>Portfolio</h3>
             </NavLink>
             <NavLink to='/blog' onClick={this.clickHandler}>
               <h3>Blog</h3>
